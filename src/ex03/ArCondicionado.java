@@ -1,4 +1,4 @@
-package ex03
+package ex03;
 public class ArCondicionado {
 
     // atributos privados
